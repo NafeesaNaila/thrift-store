@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* -----------------GENERAL--------------- */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f5f1ec;
+    color: #3e3a36;
+}
+
+/* -----------------HOME BACKGROUND-------- */
+body.home {
+    background-image: url("../images/hero.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+/* ------------------OVERLAY--------------- */
+body.home::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(245, 241, 236, 0.9);
+    z-index: -1;
+}
+
+/*------------------ NAVBAR----------------- */
+nav {
+    background: #5c4033;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: #fff;
+}
+
+.nav-links a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+/*--------------------HOME PAGE THREE IMAGES-------------*/
+.image-row {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.image-row img {
+    width: 250px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+
+/*-------------------ABOUT US PAGE VIDEO---------*/
+.video-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.video-container video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* HERO */
+.hero {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 42px;
+    color: #5c4033;
+}
+
+/* CONTAINER */
+.container {
+    padding: 60px 30px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+/* SCROLL ROW (SWIPE) */
+.scroll-row {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+}
+
+.scroll-row img {
+    width: 220px;
+    border-radius: 15px;
+}
+
+/* HEADINGS */
+h1, h2, h3 {
+    color: #5c4033;
+    margin-bottom: 15px;
+}
+/* VIDEO HERO SECTION */
+.video-hero {
+    position: relative;
+    height: 90vh;
+    overflow: hidden;
+}
+
+.video-hero video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* TEXT OVER VIDEO */
+.video-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #5c4033;
+    background: rgba(245, 241, 236, 0.75);
+    padding: 30px 40px;
+    border-radius: 16px;
+}
+
+.video-text h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
